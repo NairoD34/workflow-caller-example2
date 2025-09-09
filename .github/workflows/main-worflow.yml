@@ -1,0 +1,13 @@
+name: Main Workflow
+
+on:
+  push:
+    branches:
+      - main
+      
+jobs:
+  call-reusable-workflow:
+    uses: NairoD34/workflow-reusable-exemple/.github/workflows/reusable-workflow.yml@main
+    with:
+      name: 'Github User'
+      run-test: true
