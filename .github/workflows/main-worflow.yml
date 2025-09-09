@@ -7,7 +7,7 @@ on:
       
 jobs:
   call-reusable-workflow:
-    uses: NairoD34/workflow-reusable-exemple/.github/workflows/workflow-reusable.yml@main
+    uses: https://github.com/NairoD34/workflow-reusable-exemple/.github/workflows/workflow-reusable.yml@main
     with:
       name: 'Github User'
       run-test: true
